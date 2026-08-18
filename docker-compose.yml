@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  hdfc-email-agent:
+    build: .
+    container_name: hdfc_email_agent_system
+    restart: always
+    env_file:
+      - .env
+    volumes:
+      - ./knowledge:/app/knowledge
+      - ./logs:/app/logs

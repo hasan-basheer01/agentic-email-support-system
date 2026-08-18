@@ -1,0 +1,77 @@
+# ==========================================
+# Environment Variables & Secrets (CRITICAL)
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+token.pickle
+client_secret*.json
+
+# ==========================================
+# Local Databases & Vector Stores
+# ==========================================
+# SQLite Conversation Memory DBs
+*.db
+*.sqlite
+*.sqlite3
+knowledge/customer_memory.db
+
+# Persistent ChromaDB / Vector Store Storage
+chroma_db/
+knowledge/chroma_db/
+vector_store/
+.chroma/
+
+# ==========================================
+# Python Runtime & Virtual Environments
+# ==========================================
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+bin/
+lib/
+include/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================================
+# IDE & Code Editor Configurations
+# ==========================================
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm / JetBrains
+.idea/
+
+# Mac / Windows System Files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# ==========================================
+# Streamlit & Cache Files
+# ==========================================
+.streamlit/secrets.toml
+.streamlit/cache/
+
+# ==========================================
+# Logs & Testing Artifacts
+# ==========================================
+*.log
+logs/
+system.log
+.pytest_cache/
+.coverage
+htmlcov/
